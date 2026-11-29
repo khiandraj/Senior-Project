@@ -11,6 +11,6 @@ print(f"Loaded {len(g)} triples\n")
 for person in g.subjects(RDF.type, FOAF.Person):
     print("Person:  ", person)
     print("Name:    ", g.value(person, FOAF.name))
-    print("Nickname:", g.value(person, FOAF.nickname))
+    print("Nickname:", g.value(person, FOAF_OPEN.nickname))
     for friend in g.objects(person, FOAF.knows):
         print("Knows:   ", friend)
